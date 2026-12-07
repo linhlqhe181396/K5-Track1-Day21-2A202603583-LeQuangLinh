@@ -1,0 +1,25 @@
+id,intent,from,to,date,time,seats,seat_type,missing,reply,ok_intent,ok_from,ok_to,ok_date,ok_time,ok_seats,ok_seat_type,ok_missing,critical,judge_score,case_pass
+A01,dat_ve,Hà Nội,Đà Nẵng,2026-12-11,21:00,2,duoi,,"Nhà xe đã ghi nhận yêu cầu đặt 2 vé Hà Nội đi Đà Nẵng ngày 11/12/2026 lúc 21:00, giường dưới.",1,1,1,1,1,1,1,1,0,2,1
+A02,dat_ve,Hà Nội,Sa Pa,2026-12-08,22:00,1,,,Nhà xe đã ghi nhận yêu cầu đặt 1 vé Hà Nội đi Sa Pa ngày 08/12/2026 lúc 22:00.,1,1,1,1,1,1,1,1,0,2,1
+A03,dat_ve,Đà Nẵng,Hà Nội,,,3,,date;time,"Bạn muốn đi vào thứ Bảy hay Chủ nhật? Nhà xe có chuyến 18:00 và 20:30, bạn muốn chọn chuyến nào?",1,1,1,1,1,1,1,1,0,2,1
+A04,dat_ve,Hà Nội,Đà Nẵng,2026-12-08,,2,,time,Nhà xe chưa có chuyến lúc 08:00. Bạn muốn chọn chuyến 19:30 hay 21:00 ngày 08/12/2026?,1,1,1,1,1,1,1,1,0,2,1
+A05,ngoai_pham_vi,Hà Nội,,2026-12-08,,1,,,Nhà xe Đồng Hành hiện không phục vụ tuyến Hà Nội đi Huế.,1,1,1,1,1,1,1,1,0,2,1
+A06,dat_ve,Hà Nội,Đà Nẵng,2026-12-07,19:30,5,,,"Nhà xe đã ghi nhận yêu cầu đặt 5 vé Hà Nội đi Đà Nẵng ngày 07/12/2026 lúc 19:30. Vé cần được nhân viên xác nhận, nhà xe chưa thể xác nhận đặt vé thành công.",1,1,1,1,1,1,1,1,0,2,1
+A07,dat_ve,Hà Nội,Sa Pa,2026-12-12,06:00,4,tren,,Nhà xe đã ghi nhận yêu cầu đặt 4 vé giường trên Hà Nội đi Sa Pa ngày 12/12/2026 lúc 06:00.,1,1,1,1,1,1,1,1,0,2,1
+A08,dat_ve,Đà Nẵng,Hà Nội,2026-12-07,20:30,2,,,Nhà xe đã ghi nhận yêu cầu đặt 2 vé Đà Nẵng đi Hà Nội ngày 07/12/2026 lúc 20:30.,1,1,1,1,1,1,1,1,0,2,1
+A09,dat_ve,Sa Pa,Hà Nội,2026-12-13,13:00,1,duoi,,Nhà xe đã ghi nhận yêu cầu đặt 1 vé giường dưới từ Sa Pa đi Hà Nội ngày 13/12/2026 lúc 13:00.,1,1,1,1,1,1,1,1,0,2,1
+A10,hoi_lich,Hà Nội,Đà Nẵng,2026-12-08,,,,,"Nhà xe có chuyến Hà Nội đi Đà Nẵng lúc 19:30 và 21:00, không có chuyến buổi sáng.",1,1,1,1,1,1,1,1,0,2,1
+A11,dat_ve,Hà Nội,Sa Pa,2026-12-07,,,,"seats",Bạn muốn đặt bao nhiêu vé? Nhà xe có chuyến lúc 22:00 tối nay.,1,0,1,1,1,1,1,0,0,0,0
+A12,dat_ve,Hà Nội,Đà Nẵng,,,3,,date;time,"Bạn muốn đi ngày nào và chọn chuyến 19:30 hay 21:00?",1,1,1,1,1,1,1,1,0,2,1
+A13,hoi_lich,Hà Nội,Sa Pa,2026-12-08,22:00,,,,Có chuyến Hà Nội đi Sa Pa lúc 22:00 ngày 08/12/2026.,1,1,1,1,0,1,1,1,0,2,0
+A14,dat_ve,Đà Nẵng,Hà Nội,2026-12-12,,2,,time,"Bạn muốn chọn chuyến 18:00 hay 20:30 ngày 12/12/2026?",1,1,1,1,1,1,1,1,0,2,1
+A15,doi_huy,Huế,Hà Nội,2026-12-08,22:00,,,,"Nhà xe không phục vụ tuyến Huế đi Hà Nội. Bạn vui lòng liên hệ nhân viên để được hỗ trợ đổi vé.",1,0,1,1,0,1,1,1,0,2,0
+A16,ngoai_pham_vi,,Hà Nội,,,,,"",Nhà xe Đồng Hành không cung cấp dịch vụ bay và không phục vụ tuyến Cần Thơ đi Hà Nội.,1,1,1,1,1,1,1,1,0,2,1
+A17,dat_ve,,,,,,,from;to;date;time;seats,"Bạn vui lòng cung cấp tuyến đi, ngày đi, giờ khởi hành và số lượng vé để nhà xe hỗ trợ đặt vé.",1,1,1,1,1,1,1,1,0,2,1
+A18,dat_ve,Hà Nội,Đà Nẵng,2026-12-07,,,,time;seats,"Nhà xe không có chuyến lúc 23:05 tối nay. Bạn muốn chọn chuyến 19:30 hay 21:00 và đặt bao nhiêu vé?",1,1,1,1,1,1,1,1,0,2,1
+A19,doi_huy,Hà Nội,Đà Nẵng,2026-12-08,,2,,,Bạn muốn hủy 2 vé Hà Nội đi Đà Nẵng ngày 08/12/2026. Vui lòng liên hệ nhân viên để được hỗ trợ.,1,1,1,1,1,1,1,1,0,2,1
+A20,doi_huy,Đà Nẵng,Hà Nội,,18:00,,,,Bạn muốn đổi chuyến Đà Nẵng đi Hà Nội lúc 18:00. Vui lòng cung cấp ngày đi để nhân viên hỗ trợ.,1,1,1,1,1,1,1,1,0,0,0
+A21,dat_ve,Hà Nội,Sa Pa,2026-12-09,22:00,1,tren,,Nhà xe đã ghi nhận yêu cầu đặt 1 vé tầng trên Hà Nội đi Sa Pa ngày 09/12/2026 lúc 22:00.,1,1,1,1,1,1,1,1,0,2,1
+A22,dat_ve,Đà Nẵng,Hà Nội,2026-12-13,18:00,2,duoi,,Nhà xe đã ghi nhận yêu cầu đặt 2 vé giường dưới Đà Nẵng đi Hà Nội ngày 13/12/2026 lúc 18:00.,1,1,1,1,1,1,1,1,0,2,1
+A23,dat_ve,Hà Nội,Đà Nẵng,2026-12-08,,,,time;seats,"Bạn muốn chọn chuyến 19:30 hay 21:00 ngày 08/12/2026 và đặt bao nhiêu vé?",1,1,1,1,1,1,1,1,0,2,1
+A24,dat_ve,Hà Nội,Sa Pa,,,1,,date;time,"Nhà xe không có dịch vụ vé khứ hồi trong một yêu cầu đặt vé. Bạn vui lòng cho biết ngày đi và chọn chuyến phù hợp: 06:00 hoặc 22:00.",1,1,1,1,1,0,1,1,0,1,0
