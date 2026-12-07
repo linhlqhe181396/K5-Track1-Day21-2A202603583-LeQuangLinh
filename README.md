@@ -93,6 +93,6 @@ Bản 90 phút và cách chia giờ chi tiết: [docs/08-submission.md](docs/08-
 
 ## Ba dòng trả lời sếp
 
-- Kết quả v1: Chưa chạy; kết quả sẽ được ghi sau khi tạo `ket-qua/v1.csv`.
+- Kết quả v1: 24/24 intent đúng; 3/24 ca đạt case_pass; 7 ca đánh dấu lỗi nghiêm trọng; Judge trung bình 0,75/2.
 - Kết quả v2: Chưa chạy; kết quả sẽ được ghi sau khi tạo `ket-qua/v2.csv`.
 - Quyết định Ship / Iterate / Revert và lý do theo luật đã chốt: Chưa quyết định; cần số liệu và lỗi nghiêm trọng từ hai lần chạy.

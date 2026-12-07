@@ -7,5 +7,6 @@
 | Rubric và quality bar | AI hỗ trợ đề xuất tiêu chí và luật | Người học chốt ngưỡng và ba nhánh quyết định trước khi chạy | Cần commit rubric trước khi tạo v1.csv |
 | Ground truth và giải thích | AI hỗ trợ gợi ý rationale | Người học kiểm lại ngày tương đối và lịch chuyến | Chưa được soát chéo 5 ca với bạn cùng bàn |
 | Prompt Judge | AI hỗ trợ viết prompt chấm reply | Người học giữ rubric trong prompt và phạm vi 0/1/2 | Chưa kiểm mức khớp với 8 reply chấm tay |
-| Chạy App v1/v2 | Chưa thực hiện | Người học phải mở Chat App riêng, dùng cùng ChatGPT cho hai phiên bản | Chưa có output thật |
+| Chạy App v1 | AI đóng vai App theo prompt v1 | Người học chạy 24 tin nhắn và lưu output | Đã so exact match; reply chưa chạy Judge đủ |
+| Chạy App v2 | Chưa thực hiện | Người học sẽ mở Chat App mới bằng cùng ChatGPT | Chưa có output thật |
 | Quyết định Ship/Iterate/Revert | Chưa thực hiện | Người học quyết định theo luật đã commit và số liệu thật | Chưa có bảng so v1-v2 |

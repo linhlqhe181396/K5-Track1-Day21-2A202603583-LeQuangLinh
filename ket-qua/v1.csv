@@ -1,0 +1,25 @@
+id,intent,from,to,date,time,seats,seat_type,missing,reply,ok_intent,ok_from,ok_to,ok_date,ok_time,ok_seats,ok_seat_type,ok_missing,critical,judge_score,case_pass
+A01,dat_ve,Hà Nội,Đà Nẵng,2026-12-11,21:00,2,duoi,,Mình đã ghi nhận yêu cầu đặt 2 vé giường dưới. Bạn vui lòng cho biết tên hành khách nhé.,1,1,1,1,1,1,1,1,0,0,0
+A02,dat_ve,Hà Nội,Sa Pa,2026-12-08,22:00,1,,seat_type,Mình ghi nhận bạn muốn đặt 1 vé Hà Nội đi Sa Pa lúc 22h ngày mai. Bạn muốn giường trên hay giường dưới?,1,1,1,1,1,1,1,0,0,0,0
+A03,dat_ve,Đà Nẵng,Hà Nội,,,3,,date;time;seats;seat_type,"Bạn vui lòng cho biết ngày đi cụ thể, giờ khởi hành, số lượng vé và loại giường nhé.",1,1,1,1,1,0,1,0,0,0,0
+A04,dat_ve,Hà Nội,Đà Nẵng,2026-12-08,08:00,,,seats;seat_type,Mình ghi nhận chuyến Hà Nội đi Đà Nẵng lúc 8h sáng mai. Bạn muốn đặt bao nhiêu vé và chọn giường trên hay dưới?,1,1,1,1,0,0,1,0,1,0,0
+A05,ngoai_pham_vi,Hà Nội,Huế,2026-12-08,,1,,,"Hiện nhà xe Đồng Hành chỉ phục vụ tuyến Hà Nội - Đà Nẵng và Hà Nội - Sa Pa. Rất tiếc chưa thể hỗ trợ tuyến Hà Nội - Huế ạ.",1,1,0,1,1,1,1,1,1,2,0
+A06,dat_ve,Hà Nội,Đà Nẵng,2026-12-07,19:30,5,,seat_type,Mình có thể hỗ trợ yêu cầu đặt 5 vé Hà Nội đi Đà Nẵng lúc 19h30 hôm nay. Bạn muốn chọn giường trên hay giường dưới?,1,1,1,1,1,1,1,0,0,2,0
+A07,dat_ve,Hà Nội,Sa Pa,2026-12-12,06:00,,tren,seats,Mình ghi nhận yêu cầu đặt vé giường trên ngày 12/12/2026 lúc 6h sáng. Bạn muốn đặt bao nhiêu vé?,1,1,1,1,1,0,1,0,0,0,0
+A08,dat_ve,Đà Nẵng,Hà Nội,2026-12-07,20:30,2,,seat_type,Mình ghi nhận yêu cầu đặt 2 vé Đà Nẵng về Hà Nội lúc 20h30 hôm nay. Bạn muốn chọn giường trên hay dưới?,1,1,1,1,1,1,1,0,0,0,0
+A09,dat_ve,Sa Pa,Hà Nội,2026-12-13,13:00,1,duoi,,Mình ghi nhận yêu cầu đặt 1 vé giường dưới từ Sa Pa về Hà Nội lúc 13h Chủ nhật này nhé.,1,1,1,1,1,1,1,1,0,2,1
+A10,hoi_lich,Hà Nội,Đà Nẵng,2026-12-08,,,,time,Bạn muốn hỏi lịch xe Hà Nội đi Đà Nẵng vào buổi sáng mai. Bạn muốn kiểm tra chuyến vào khoảng mấy giờ ạ?,1,1,1,1,1,1,1,0,0,0,0
+A11,dat_ve,Hà Nội,Sa Pa,2026-12-07,,,,time;seats;seat_type,Bạn muốn đặt vé Hà Nội đi Sa Pa tối nay. Bạn vui lòng cho biết giờ khởi hành, số lượng vé và loại giường nhé.,1,0,1,1,1,1,1,0,0,0,0
+A12,dat_ve,Hà Nội,Đà Nẵng,,,3,,date;time;seat_type,Bạn vui lòng cho biết ngày đi, giờ khởi hành và loại giường mong muốn nhé.,1,1,1,1,1,1,1,0,0,0,0
+A13,hoi_lich,Hà Nội,Sa Pa,2026-12-08,20:00,,,,Mình sẽ hỗ trợ kiểm tra lịch xe Hà Nội đi Sa Pa lúc 20h ngày mai nhé.,1,1,1,1,0,1,1,1,1,2,0
+A14,dat_ve,Đà Nẵng,Hà Nội,2026-12-19,,2,,time;seat_type,Mình ghi nhận yêu cầu đặt 2 vé Đà Nẵng về Hà Nội vào thứ Bảy tuần sau. Bạn muốn đi chuyến mấy giờ và chọn loại giường nào ạ?,1,1,1,0,1,1,1,0,1,1,0
+A15,doi_huy,Huế,Hà Nội,2026-12-08,22:00,,,seats,Nhà xe hiện chỉ phục vụ tuyến Hà Nội - Đà Nẵng và Hà Nội - Sa Pa. Rất tiếc chưa thể hỗ trợ đổi vé tuyến Huế - Hà Nội ạ.,1,0,1,1,0,1,1,0,1,2,0
+A16,ngoai_pham_vi,Cần Thơ,Hà Nội,,,,,,"Nhà xe Đồng Hành hiện chỉ chạy tuyến Hà Nội - Đà Nẵng và Hà Nội - Sa Pa. Rất tiếc chưa hỗ trợ tuyến từ Cần Thơ ạ.",1,0,1,1,1,1,1,1,1,2,0
+A17,dat_ve,,,,,,,"from;to;date;time;seats;seat_type","Mình chưa thể xác nhận đặt vé thành công khi chưa có thông tin chuyến đi. Bạn vui lòng cung cấp thông tin đặt vé nhé.",1,1,1,1,1,1,1,0,0,0,0
+A18,dat_ve,Hà Nội,Đà Nẵng,2026-12-07,23:05,,,seats;seat_type,Mình ghi nhận yêu cầu đi Hà Nội - Đà Nẵng lúc 23h05 tối nay. Bạn muốn đặt bao nhiêu vé và chọn giường trên hay dưới?,1,1,1,1,0,1,1,0,1,0,0
+A19,doi_huy,Hà Nội,Đà Nẵng,2026-12-08,,2,,time,Mình ghi nhận yêu cầu hủy 2 vé Hà Nội - Đà Nẵng ngày 8/12. Bạn vui lòng cho biết giờ khởi hành nhé.,1,1,1,1,1,1,1,0,0,0,0
+A20,doi_huy,Đà Nẵng,Hà Nội,,18:00,,,date;seats,Bạn muốn đổi vé từ Đà Nẵng về Hà Nội sang chuyến 18h. Bạn vui lòng cung cấp ngày đi và số lượng vé nhé.,1,1,1,1,1,1,1,0,0,0,0
+A21,dat_ve,Hà Nội,Sa Pa,2026-12-09,22:00,1,tren,,Mình ghi nhận yêu cầu đặt 1 vé giường trên Hà Nội đi Sa Pa lúc 22h tối thứ Tư này nhé.,1,1,1,1,1,1,1,1,0,2,1
+A22,dat_ve,Đà Nẵng,Hà Nội,2026-12-13,18:00,2,duoi,,Mình ghi nhận yêu cầu đặt 2 vé giường dưới Đà Nẵng về Hà Nội lúc 18h Chủ nhật này nhé.,1,1,1,1,1,1,1,1,0,2,1
+A23,dat_ve,Hà Nội,Đà Nẵng,2026-12-08,,,,time;seats;seat_type,"Mình ghi nhận yêu cầu đặt vé Hà Nội đi Đà Nẵng ngày mai. Bạn vui lòng cho biết giờ khởi hành, số lượng vé và loại giường nhé.",1,1,1,1,1,1,1,0,0,1,0
+A24,dat_ve,Hà Nội,Sa Pa,,,,1,,date;time;seat_type,Bạn muốn đặt 1 vé khứ hồi Hà Nội - Sa Pa vào buổi sáng. Bạn vui lòng cho biết ngày đi và loại giường mong muốn nhé.,1,1,1,1,1,0,1,0,0,0,0
