@@ -2,7 +2,11 @@
 
 ## Vibe check 5 input
 
-Chưa chạy vì cần gửi input qua Chat App mới. Kế hoạch vibe check: gửi A01, A03, A04, A05 và A06; ghi output thật trước khi dùng đáp án.
+Đã chạy v1 trên A01, A03, A04, A05 và A06. Quan sát:
+- A04 điền 08:00 dù 08:00 không nằm trong lịch.
+- A05 điền `to = Huế` dù Huế ngoài phạm vi.
+- A03 thêm seats và seat_type vào missing.
+- A06 không xác nhận vé thành công nhưng hỏi loại giường chưa nằm trong missing.
 
 ## Tiêu chí và phương pháp chấm
 
@@ -43,4 +47,4 @@ Luật phủ ba nhánh dựa trên pass rate, nhóm nặng và critical failures
 
 ## Kiểm tra Judge
 
-Chưa có output v1. Sau khi chạy, chấm tay 8 reply trước rồi mới đọc điểm Judge, ghi x/8 và sửa rubric nếu dưới 6/8.
+Đã chấm tay 8 reply A01-A08 trước khi đọc toàn bộ output Judge. Độ khớp là 6/8. Phân bố điểm Judge: 14 ca 0, 2 ca 1, 8 ca 2. Điểm trung bình 0,75/2.
