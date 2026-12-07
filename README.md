@@ -86,13 +86,13 @@ Bản 90 phút và cách chia giờ chi tiết: [docs/08-submission.md](docs/08-
 
 ## Thông tin học viên
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Bài đã chọn: A / B / C <!-- Chọn một -->
-- Công cụ và model dùng cho Chat App v1 và v2: <!-- Điền -->
+- Họ và tên: Lê Quang Linh
+- Mã học viên: 2A202603583
+- Bài đã chọn: A
+- Công cụ và model dùng cho Chat App v1 và v2: ChatGPT
 
 ## Ba dòng trả lời sếp
 
-- Kết quả v1: <!-- Điền sau khi chạy -->
-- Kết quả v2: <!-- Điền sau khi chạy -->
-- Quyết định Ship / Iterate / Revert và lý do theo luật đã chốt: <!-- Điền -->
+- Kết quả v1: Chưa chạy; kết quả sẽ được ghi sau khi tạo `ket-qua/v1.csv`.
+- Kết quả v2: Chưa chạy; kết quả sẽ được ghi sau khi tạo `ket-qua/v2.csv`.
+- Quyết định Ship / Iterate / Revert và lý do theo luật đã chốt: Chưa quyết định; cần số liệu và lỗi nghiêm trọng từ hai lần chạy.

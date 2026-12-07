@@ -1,23 +1,23 @@
 # 5 · Cải thiện và quyết định
 
-Theo [Bước 5](../docs/07-improve.md), chỉ sửa prompt một lần và chạy lại toàn bộ dataset bằng cùng model và cách chấm.
-
 ## Thay đổi và bằng chứng
 
-<!-- Nhóm lỗi, mã ca, thay đổi ở prompt v2, giả thuyết và trade-off. -->
+Chưa có bằng chứng v1. Candidate v2 đã thêm rõ mốc lịch, lịch chạy, quy tắc không đoán, quy tắc không xác nhận đã đặt và yêu cầu hỏi đúng missing.
+
+Sau khi chạy v1, gắn mỗi thay đổi với nhóm lỗi và mã ca quan sát được.
 
 ## So sánh v1 và v2
 
-<!-- Theo tiêu chí, nhóm tình huống, critical failures, quality bar. -->
+Chưa thực hiện. Cần ghi theo tiêu chí, nhóm tình huống, critical failures và quality bar bằng output thật của hai lần chạy.
 
 ## Ca cải thiện và ca thụt lùi
 
-<!-- Liệt kê mã ca cho cả hai nhóm. -->
+Chưa thực hiện. Cần liệt kê mã ca improved và regressed.
 
 ## Quyết định
 
-<!-- Ship, Iterate hoặc Revert theo đúng luật đã commit; giải thích. -->
+Chưa quyết định. Quyết định cuối phải dựa đúng luật ở `ngay-21/3-rubric.md`.
 
 ## Dataset v1.1
 
-<!-- Ghi ít nhất 2 mã ca mới được bổ sung sau khi so sánh. Không tính các ca này vào bảng so v1 và v2. -->
+Sau khi so sánh, thêm ít nhất hai ca mới vào cuối dataset. Ghi mã ca, phiên bản `v1.1`, loại lỗi mới và lý do. Không đưa ca mới vào bảng so v1-v2.

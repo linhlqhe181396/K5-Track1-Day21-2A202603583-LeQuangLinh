@@ -1,19 +1,19 @@
 # 4 · Kết quả v1 và phân tích lỗi
 
-Theo [Bước 4](../docs/06-run.md), lưu output cùng cột điểm trong `ket-qua/v1.csv`.
-
 ## Kết quả theo tiêu chí và nhóm tình huống
 
-<!-- Bảng tỷ lệ đạt, số ca, so với quality bar. -->
+Chưa chạy v1. Kết quả phải được ghi trong `ket-qua/v1.csv` bằng output thật từ Chat App.
+
+Sau khi chạy, điền tỷ lệ đạt và số ca cho từng cột trường, từng category, và so quality bar.
 
 ## Lỗi nghiêm trọng
 
-<!-- Số lượng và mã ca. -->
+Chưa đo. Sau khi chạy, liệt kê số lượng và mã ca có `critical = 1`.
 
 ## Các nhóm lỗi
 
-<!-- Ít nhất 3 nhóm, mỗi nhóm có mã ca; phân biệt quan sát với giả thuyết nguyên nhân. -->
+Chưa phân tích từ output thật. Sau khi chạy, báo cáo ít nhất ba nhóm recurring patterns kèm mã ca và tách rõ quan sát với giả thuyết nguyên nhân.
 
 ## Kiểm grader và Judge
 
-<!-- Kiểm tay 5 dòng công thức; so nhãn tay với Judge trên 8 reply, ghi x/8 (bản 90 phút: x/5) và phân bố điểm 0/1/2 của Judge. -->
+Chưa thực hiện. Cần kiểm tay ít nhất 5 dòng công thức; chấm tay 8 reply rồi so với điểm Judge, ghi x/8 và phân bố điểm 0/1/2.
